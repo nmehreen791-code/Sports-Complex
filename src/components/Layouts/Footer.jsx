@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-white py-6">
+    <footer className="bg-slate-900 text-white py-6     ">
       <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6 text-sm md:text-base">
         {/* Left - Company Info */}
         <div>
